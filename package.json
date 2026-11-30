@@ -1,0 +1,18 @@
+{
+  "name": "warcraft3-rts-upgrade",
+  "version": "1.0.0",
+  "description": "RTS upgrade kit: stylized WC3-like cartoon rendering, spatialized WebAudio, 4 faction hero campaigns, tests & GitHub CI",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/game.test.mjs"
+  },
+  "keywords": [
+    "rts",
+    "warcraft",
+    "toon-shader",
+    "webaudio",
+    "campaigns",
+    "tests"
+  ],
+  "license": "MIT"
+}
